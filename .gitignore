@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled macOS SpeechAnalyzer binary (rebuild from wx_speech.swift)
+wx_speech
+*.dSYM/
+
+# macOS / Editor artifacts
+.DS_Store
+._*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local runtime secrets, caches & databases (never commit)
+.env
+.env.*
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+all_keys.json
+dashboard_ai_config.json
+dashboard_summaries.json
